@@ -98,10 +98,14 @@ export const generateAiAssistance = async (
 
   const ai = await getGeminiClient();
 
+  console.log("Starting Gemini API request...");
+
   const response = await ai.interactions.create({
     model: "gemini-3.8-flash",
     input: createPrompt(stage, cleanedContext),
   });
+
+  console.log("Gemini API response received.");
 
   const output = response.output_text?.trim();
 

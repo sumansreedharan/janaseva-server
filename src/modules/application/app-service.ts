@@ -42,3 +42,13 @@ export const getApplications = async (
     },
   });
 };
+
+
+export const getApplicationById = async (id: string) => {
+  return prisma.application.findUnique({
+    where: {
+      id,
+    },
+  });
+};
+
