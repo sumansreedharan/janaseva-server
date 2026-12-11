@@ -286,7 +286,7 @@ npm run build
 
 The backend is consumed by the Janaseva frontend.
 
-**Frontend Repository:** [Add the janaseva-client GitHub URL]
+**Frontend Repository:** https://github.com/sumansreedharan/janaseva-client
 
 The frontend communicates with the backend using the configured API base URL.
 
