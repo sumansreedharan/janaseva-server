@@ -8,9 +8,16 @@ import aiAssistanceRoutes from "./modules/ai-assistance/ai-route";
 
 const app = express();
 
-app.use(cors({
-  origin: "http://localhost:3000",
-}));
+const allowedOrigins = [
+  "http://localhost:3000",
+  "https://janaseva-client-six.vercel.app",
+];
+
+app.use(
+  cors({
+    origin: allowedOrigins,
+  })
+);
 
 app.use(express.json());
 
